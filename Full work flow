@@ -1,0 +1,52 @@
+Here is the complete Table of Contents for the course "Fine-Tuning Your AI Models: From Beginner to Advanced":
+
+Chapter: Introduction
+
+Fine-tune an LLM to triage support tickets
+What you should know
+
+Chapter: 1. Exploring Fine-Tuning Concepts and Tradeoffs
+
+Explore how LLMs learn
+Compare prompting, RAG, and fine-tuning
+Understand PEFT and LoRA
+Count the costs of fine-tuning
+
+Chapter: 2. Setting Up Your Fine-Tuning Environment
+
+Tour the stack and choose your base model
+Load the base model and test it on a ticket
+Set up Google Colab and Hugging Face access
+
+Chapter: 3. Preparing Data for Fine-Tuning
+
+Source training data for the support assistant
+Generate synthetic examples with a frontier model
+Format data with chat templates
+Split and validate your dataset
+Solution: Build the training dataset
+Challenge: Build the training dataset
+
+Chapter: 4. Fine-Tuning with LoRA
+
+Configure LoRA hyperparameters
+Train the support assistant
+Troubleshoot common training problems
+Solution: Fine-tune the support assistant
+
+Chapter: 5. Evaluating Your Model
+
+Compare your model to the baseline
+Evaluate with an LLM judge
+Solution: Score your model against the baseline
+Challenge: Score your model against the baseline
+
+Chapter: 6. Deploying and Using Your Model
+
+Merge your model and run it locally with Ollama
+Solution: Put the assistant to work
+Challenge: Put the assistant to work
+
+Chapter: Conclusion
+
+Continue your fine-tuning journey
